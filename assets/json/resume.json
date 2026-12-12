@@ -6,7 +6,7 @@
     "email": "hbxzhang@gmail.com",
     "phone": "206-609-8522",
     "url": "https://github.com/Ratu8P",
-    "summary": "Computer Science graduate student with expertise in full-stack development, distributed systems, and AI/ML. Experienced in building scalable enterprise applications and conducting cutting-edge research in autonomous driving systems.",
+    "summary": "Software engineer with an M.S. in Computer Science and expertise in full-stack development, distributed systems, and AI/ML. Experienced in building scalable enterprise applications and conducting cutting-edge research in autonomous driving systems.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -64,9 +64,8 @@
       "endDate": "2024-08-01",
       "summary": "Conducted cutting-edge research in autonomous driving systems, developing 3D object detection models and multi-modal perception systems.",
       "highlights": [
-        "Developed vehicle-infrastructure cooperative 3D object detection model, achieving 2.5% improvement in 3D AP and BEV AP",
+        "Developed vehicle-infrastructure cooperative 3D object detection model, improving 3D AP and BEV AP by about 2.5% over the FFNet baseline (NeurIPS 2023)",
         "Built multi-modal collaborative perception system integrating camera and LiDAR data with 8% performance improvement",
-        "Contributed to research published in NeurIPS 2023",
         "Collaborated with scientists and domain experts to shape future research directions"
       ]
     },
@@ -188,6 +187,25 @@
   ],
   "references": [],
   "projects": [
+    {
+      "name": "BIM Intelligent Toolbox",
+      "summary": "Two-person Rhino 8 plugin in C# that automates fabrication documentation.",
+      "highlights": [
+        "Automated attribute filling, material list generation, and drawing extraction",
+        "Ported attribute autofill from Python to C# and added a dockable sidebar panel with progress tracking"
+      ],
+      "startDate": "2025-06-01",
+      "endDate": "2025-12-01",
+      "url": ""
+    },
+    {
+      "name": "ASL Recognition",
+      "summary": "American Sign Language recognition using MediaPipe hand keypoints and a lightweight CNN.",
+      "highlights": [
+        "Classified 3D hand keypoints instead of raw images to reduce input size"
+      ],
+      "url": "https://github.com/Ratu8P/ASL_Recognition"
+    },
     {
       "name": "YVR-Voyage-Watch",
       "summary": "Mobile application using React Native with YOLOv8 and OpenCV for real-time object detection, optimized with TensorRT for sub-55ms processing time per frame.",

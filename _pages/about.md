@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Computer Science Graduate Student | Software Engineer | AI/ML Researcher
+subtitle: Software Engineer | AI/ML
 
 profile:
   align: right
@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>206-609-8522</p>
-    <p>hbxzhang@gmail.com</p>v
+    <p>hbxzhang@gmail.com</p>
     <p>San Jose, CA</p>
     <p>Eligible to work under OPT (F-1) or TN visa</p>
 
@@ -30,7 +30,7 @@ latest_posts:
 
 ## About Me
 
-I'm Haobo (Louie) Zhang, a Computer Science graduate student at Northeastern University (3.9/4.0 GPA) with a passion for building scalable distributed systems and AI-powered applications. My expertise spans full-stack development, cloud architecture, and machine learning, with hands-on experience in enterprise-level software engineering.
+I'm Haobo (Louie) Zhang, a software engineer with an M.S. in Computer Science from Northeastern University (3.9/4.0 GPA) and a passion for building scalable distributed systems and AI-powered applications. My expertise spans full-stack development, cloud architecture, and machine learning, with hands-on experience in enterprise-level software engineering.
 
 ## Education
 
@@ -58,8 +58,8 @@ Roanoke College, Salem, VA
 **Software Engineer Intern** | SK Hynix Memory Solution America, San Jose, CA (Oct 2025 - Present)
 
 - Supported enterprise PCIe SSD validation and debug, partnering with Application Engineering and system engineers to reproduce failures, isolate root causes, and improve product reliability
-- Developed and maintained Python-based test automation to streamline validation workflows, including test orchestration, log collection, and resultreporting for system-level testing
-- Built AI-assisted engineering utilities using Retrieval-Augmented Generation (RAG) and related workflows to accelerate troubleshooting, knowledgeretrieval, and validation triage
+- Developed and maintained Python-based test automation to streamline validation workflows, including test orchestration, log collection, and result reporting for system-level testing
+- Built AI-assisted engineering utilities using Retrieval-Augmented Generation (RAG) and related workflows to accelerate troubleshooting, knowledge retrieval, and validation triage
 - Applied ML techniques for log mining and anomaly detection to surface failure signatures, reduce manual log review, and improve debug efficiency
 
 **Software Development Engineer Intern** | Healthy Claws, New York, NY (Apr 2024 - Aug 2024)
@@ -71,11 +71,16 @@ Roanoke College, Salem, VA
 
 **Research Engineer Intern** | Changjia Fengxing Intelligent Technology (Jan 2024 - Aug 2024)
 
-- Developed vehicle-infrastructure cooperative 3D object detection model, achieving 2.5% improvement in 3D AP and BEV AP
+- Developed vehicle-infrastructure cooperative 3D object detection model, improving 3D AP and BEV AP by about 2.5% over the FFNet baseline (NeurIPS 2023)
 - Built multi-modal collaborative perception system integrating camera and LiDAR data with 8% performance improvement
-- Contributed to research published in NeurIPS 2023
 
 ## Featured Projects
+
+**BIM Intelligent Toolbox** (Jun 2025 - Dec 2025)  
+Two-person Rhino 8 plugin in C# that automates fabrication documentation: attribute filling, material lists, and drawing extraction.
+
+**ASL Recognition**  
+American Sign Language recognition using MediaPipe hand keypoints and a lightweight CNN. [Code](https://github.com/Ratu8P/ASL_Recognition)
 
 **YVR-Voyage-Watch** (Sept 2024 - Jan 2025)  
 Mobile application using React Native with YOLOv8 and OpenCV for real-time object detection, optimized with TensorRT for <55ms processing time per frame.
