@@ -210,9 +210,7 @@
     {
       "name": "ASL Recognition",
       "summary": "American Sign Language recognition using MediaPipe hand keypoints and a lightweight CNN.",
-      "highlights": [
-        "Classified 3D hand keypoints instead of raw images to reduce input size"
-      ],
+      "highlights": ["Classified 3D hand keypoints instead of raw images to reduce input size"],
       "url": "https://github.com/Ratu8P/ASL_Recognition"
     },
     {
