@@ -217,15 +217,14 @@
     },
     {
       "name": "YVR-Voyage-Watch",
-      "summary": "Mobile application using React Native with YOLOv8 and OpenCV for real-time object detection, optimized with TensorRT for sub-55ms processing time per frame.",
+      "summary": "Hackathon project: real-time airport monitoring with YOLOv8 and OpenCV: people counting, fall and lost-item detection, and broken tile detection, with alerts pushed to Firebase.",
       "highlights": [
-        "Developed mobile app with React Native for real-time object detection",
-        "Optimized YOLOv8 model with TensorRT and quantization for <55ms processing time",
-        "Accelerated video processing using CUDA supporting 10 parallel streams",
-        "Integrated Firebase Firestore and Storage with offline persistence"
+        "Built people counting, fall detection, and lost-item detection on live video",
+        "Pushed detection alerts to Firebase",
+        "Fine-tuned YOLOv8 on a custom broken-tile dataset (100 epochs, GPU), reaching 0.84 mAP50-95 on validation."
       ],
-      "startDate": "2024-09-01",
-      "endDate": "2025-01-01",
+      "startDate": "2024-04-01",
+      "endDate": "2024-04-30",
       "url": ""
     },
     {

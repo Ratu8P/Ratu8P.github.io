@@ -83,8 +83,8 @@ Two-person Rhino 8 plugin in C# that automates fabrication documentation: attrib
 **ASL Recognition**  
 American Sign Language recognition using MediaPipe hand keypoints and a lightweight CNN. [Code](https://github.com/Ratu8P/ASL_Recognition)
 
-**YVR-Voyage-Watch** (Sept 2024 - Jan 2025)  
-Mobile application using React Native with YOLOv8 and OpenCV for real-time object detection, optimized with TensorRT for <55ms processing time per frame.
+**YVR-Voyage-Watch** (Hackathon, Apr 2024)  
+Real-time airport monitoring with YOLOv8 and OpenCV: people counting, fall and lost-item detection, and broken tile detection, with alerts pushed to Firebase. Fine-tuned YOLOv8 on a custom broken-tile dataset (100 epochs, GPU), reaching 0.84 mAP50-95 on validation.
 
 **Scalable Distributed Ski Data System** (May 2024 - Aug 2024)  
 Built distributed cloud system with Java and AWS EC2, scaling from 1M to 5M records through JVM optimization and Redis caching strategy.
