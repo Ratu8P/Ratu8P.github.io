@@ -30,9 +30,9 @@
   "work": [
     {
       "name": "SK Hynix Memory Solutions America",
-      "position": "Software Engineer Intern",
+      "position": "Senior Software Engineer",
       "url": "",
-      "startDate": "2025-10-13",
+      "startDate": "2026-04-15",
       "endDate": "Present",
       "summary": "Developed automation and AI assisted tooling to improve enterprise PCIe SSD validation efficiency, failure analysis, and system reliability.",
       "highlights": [
@@ -41,6 +41,15 @@
         "Built AI assisted engineering utilities using Retrieval Augmented Generation to accelerate troubleshooting, knowledge retrieval, and validation triage",
         "Applied machine learning techniques for log mining and anomaly detection to identify failure signatures and reduce manual log analysis effort"
       ]
+    },
+    {
+      "name": "SK Hynix Memory Solutions America",
+      "position": "Software Engineer Intern",
+      "url": "",
+      "startDate": "2025-10-13",
+      "endDate": "2026-04-15",
+      "summary": "",
+      "highlights": []
     },
     {
       "name": "Healthy Claws",

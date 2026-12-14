@@ -55,7 +55,8 @@ Roanoke College, Salem, VA
 
 ## Recent Experience
 
-**Software Engineer Intern** | SK Hynix Memory Solution America, San Jose, CA (Oct 2025 - Present)
+**Senior Software Engineer** (Apr 2026 - Present), previously **Software Engineer Intern** (Oct 2025 - Apr 2026)  
+SK Hynix Memory Solutions America, San Jose, CA
 
 - Supported enterprise PCIe SSD validation and debug, partnering with Application Engineering and system engineers to reproduce failures, isolate root causes, and improve product reliability
 - Developed and maintained Python-based test automation to streamline validation workflows, including test orchestration, log collection, and result reporting for system-level testing
