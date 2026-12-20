@@ -402,7 +402,32 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{
+          section: "News",},{id: "projects-asl-recognition",
+          title: 'ASL Recognition',
+          description: "Real-time American Sign Language letter recognition from hand keypoints.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/asl-recognition/";
+            },},{id: "projects-bim-intelligent-toolbox",
+          title: 'BIM Intelligent Toolbox',
+          description: "Rhino 8 plugin in C# that automates fabrication documentation.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/bim/";
+            },},{id: "projects-facial-expression-recognition",
+          title: 'Facial Expression Recognition',
+          description: "Transfer-learning comparison for emotion recognition, with Grad-CAM.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/facial-expression-recognition/";
+            },},{id: "projects-scalable-distributed-ski-data-system",
+          title: 'Scalable Distributed Ski Data System',
+          description: "Java and AWS backend scaled from 1M to 5M lift records.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ski-data-system/";
+            },},{id: "projects-yvr-voyage-watch",
+          title: 'YVR-Voyage-Watch',
+          description: "Hackathon prototype for real-time airport monitoring with YOLOv8.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/yvr-voyage-watch/";
+            },},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
