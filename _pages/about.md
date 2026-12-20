@@ -76,23 +76,23 @@ description: Haobo (Louie) Zhang, software engineer working on SSD validation au
   </div>
   <div class="cards" id="cards">
     <article class="card-p" data-tags="tools c# rhino">
-      <h3>BIM Intelligent Toolbox</h3><div class="when">Jun 2025 - Dec 2025 · two-person project</div>
+      <h3><a href="{{ '/projects/bim/' | relative_url }}">BIM Intelligent Toolbox</a></h3><div class="when">Jun 2025 - Dec 2025 · two-person project</div>
       <p>Rhino 8 plugin in C# that automates fabrication documentation: attribute filling, material lists, and drawing extraction. I ported attribute autofill from Python to C#, built material list generation with edge length and angle calculation, and the sidebar panel with progress tracking.</p>
       <div class="tags"><span class="chip">C#</span><span class="chip">Rhino 8</span></div>
     </article>
     <article class="card-p" data-tags="ai python opencv yolov8 firebase">
-      <h3>YVR-Voyage-Watch</h3><div class="when">Hackathon · Apr 2024</div>
+      <h3><a href="{{ '/projects/yvr-voyage-watch/' | relative_url }}">YVR-Voyage-Watch</a></h3><div class="when">Hackathon · Apr 2024</div>
       <p>Real-time airport monitoring: people counting, fall and lost-item detection, and broken tile detection, with alerts pushed to Firebase. Fine-tuned YOLOv8 on a custom broken-tile dataset (100 epochs, GPU) to 0.84 mAP50-95 on validation.</p>
       <div class="tags"><span class="chip">YOLOv8</span><span class="chip">OpenCV</span><span class="chip">Python</span><span class="chip">Firebase</span></div>
     </article>
     <article class="card-p" data-tags="ai python mediapipe cnn">
-      <h3>ASL Recognition</h3><div class="when">Computer vision</div>
+      <h3><a href="{{ '/projects/asl-recognition/' | relative_url }}">ASL Recognition</a></h3><div class="when">Computer vision</div>
       <p>American Sign Language recognition using MediaPipe hand keypoints and a lightweight CNN, classifying 3D keypoints instead of raw images to reduce input size.</p>
       <div class="tags"><span class="chip">MediaPipe</span><span class="chip">CNN</span><span class="chip">Python</span></div>
       <div class="links"><a href="https://github.com/Ratu8P/ASL_Recognition" target="_blank" rel="noopener">Code on GitHub →</a></div>
     </article>
     <article class="card-p" data-tags="backend java aws redis jmeter">
-      <h3>Scalable Distributed Ski Data System</h3><div class="when">May 2024 - Aug 2024</div>
+      <h3><a href="{{ '/projects/ski-data-system/' | relative_url }}">Scalable Distributed Ski Data System</a></h3><div class="when">May 2024 - Aug 2024</div>
       <p>Distributed Java system on AWS EC2 scaling from 1M to 5M lift records through JVM tuning, a stateless HTTP API, load balancing with auto scaling, and Redis caching (LRU plus expiry) that cut query latency from 200ms to 50ms. Stress tested with JMeter at 4,000 requests per second.</p>
       <div class="tags"><span class="chip">Java</span><span class="chip">AWS</span><span class="chip">Redis</span><span class="chip">JMeter</span></div>
       <div class="links"><a href="https://github.com/Ratu8P/Ski_Resort_API-3.0" target="_blank" rel="noopener">Code on GitHub →</a></div>
