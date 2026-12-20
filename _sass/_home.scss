@@ -13,7 +13,7 @@
   .hero-photo { width: 168px; height: 168px; flex: none; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px var(--global-bg-color), 0 0 0 6px var(--global-theme-color); }
   .hero-name { font-size: 2.3rem; font-weight: 700; line-height: 1.15; margin: 0; }
   .hero-role { color: var(--global-theme-color); font-weight: 600; margin: 0.3rem 0 0.8rem; }
-  .hero-lead { max-width: 34rem; margin-bottom: 0.9rem; }
+  
   .hero-meta { font-size: 0.9rem; color: var(--global-text-color-light); margin-bottom: 1rem; span + span::before { content: "·"; margin: 0 0.5rem; } }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .btn-home { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 1rem; border-radius: 999px; border: 1px solid var(--global-theme-color);
@@ -52,8 +52,7 @@
   /* Projects */
   .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.2rem; }
   .chip { display: inline-block; padding: 0.2rem 0.75rem; border-radius: 999px; font-size: 0.85rem; border: 1px solid var(--home-border); background: transparent; color: var(--global-text-color); cursor: default; }
-  button.chip, .chip.clickable { cursor: pointer; &:hover { border-color: var(--global-theme-color); color: var(--global-theme-color); } }
-  .chip.clickable { border-color: var(--global-theme-color); color: var(--global-theme-color); }
+  button.chip { cursor: pointer; &:hover { border-color: var(--global-theme-color); color: var(--global-theme-color); } }
   .chip.on { background: var(--global-theme-color); border-color: var(--global-theme-color); color: var(--global-hover-text-color); }
   .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
   .card-p { border: 1px solid var(--home-border); border-radius: var(--home-radius); padding: 1.1rem; background: var(--global-card-bg-color); display: flex; flex-direction: column; gap: 0.5rem;
@@ -69,7 +68,6 @@
   /* Skills */
   .skill-group { margin-bottom: 1rem; h3 { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--global-text-color-light); margin-bottom: 0.5rem; }
     .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; } }
-  .skills-hint { font-size: 0.82rem; color: var(--global-text-color-light); }
 
   /* Education */
   .edu { display: grid; gap: 0.7rem; .row { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; border-bottom: 1px dashed var(--home-border); padding-bottom: 0.6rem; } small { color: var(--global-text-color-light); } }
@@ -79,7 +77,7 @@
   @media (prefers-reduced-motion: reduce) { &.js-on .reveal { opacity: 1; transform: none; transition: none; } .btn-home, .stat, .card-p { transition: none; } }
 
   @media (max-width: 700px) {
-    .hero { flex-direction: column; text-align: center; .hero-actions { justify-content: center; } .hero-lead { margin-inline: auto; } }
+    .hero { flex-direction: column; text-align: center; .hero-actions { justify-content: center; } }
     .hero-name { font-size: 1.9rem; }
     .stats { grid-template-columns: 1fr; }
     .cards { grid-template-columns: 1fr; }

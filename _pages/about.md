@@ -11,7 +11,6 @@ description: Haobo (Louie) Zhang, software engineer working on SSD validation au
   <div>
     <h1 class="hero-name">Haobo (Louie) Zhang</h1>
     <p class="hero-role">Senior Software Engineer · AI/ML</p>
-    <p class="hero-lead">I build reliable software and AI-assisted tooling: test automation and RAG workflows for PCIe SSD validation, distributed backends, and computer vision.</p>
     <p class="hero-meta"><span>San Jose, CA</span><span>M.S. CS, Northeastern (3.9/4.0)</span><span>OPT (F-1) or TN, no sponsorship required</span></p>
     <div class="hero-actions">
       <a class="btn-home primary" href="{{ '/assets/pdf/Resume_Haobo_Zhang.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> Resume</a>
@@ -113,7 +112,6 @@ description: Haobo (Louie) Zhang, software engineer working on SSD validation au
 
 <section id="skills" class="reveal">
   <h2 class="home-h">Skills</h2>
-  <p class="skills-hint">Highlighted skills are used in a project above. Click one to filter the projects.</p>
   <div class="skill-group"><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">C/C++</span><span class="chip">C#</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">SQL</span></div></div>
   <div class="skill-group"><h3>Frameworks</h3><div class="chips"><span class="chip">React</span><span class="chip">React Native</span><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">Spring Boot</span><span class="chip">Spring Cloud</span><span class="chip">Flask</span><span class="chip">Django</span></div></div>
   <div class="skill-group"><h3>AI / ML</h3><div class="chips"><span class="chip">RAG</span><span class="chip">YOLOv8</span><span class="chip">OpenCV</span><span class="chip">MediaPipe</span><span class="chip">CNN</span></div></div>
@@ -156,24 +154,14 @@ description: Haobo (Louie) Zhang, software engineer working on SSD validation au
     t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); history.replaceState(null, '', a.getAttribute('href'));
   }); });
 
-  // Project filter, driven by the filter buttons and by skill chips
+  // Project filter
   var cards = [].slice.call(document.querySelectorAll('#cards .card-p'));
   var btns = [].slice.call(document.querySelectorAll('#filters .chip'));
-  function norm(s) { return s.toLowerCase().replace(/[^a-z0-9#]/g, ''); }
   function apply(tag) {
     cards.forEach(function (c) { c.classList.toggle('hide', tag !== 'all' && (' ' + c.dataset.tags + ' ').indexOf(' ' + tag + ' ') < 0); });
     btns.forEach(function (b) { b.classList.toggle('on', b.dataset.filter === tag); });
-    document.querySelectorAll('#skills .chip.clickable').forEach(function (c) { c.classList.toggle('on', norm(c.textContent) === tag); });
   }
   btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.filter); }); });
-  var known = {};
-  cards.forEach(function (c) { c.dataset.tags.split(' ').forEach(function (t) { known[t] = 1; }); });
-  document.querySelectorAll('#skills .chip').forEach(function (c) {
-    var k = norm(c.textContent); if (!known[k]) return;
-    c.classList.add('clickable'); c.setAttribute('role', 'button'); c.tabIndex = 0;
-    function go() { apply(k); document.getElementById('projects').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); }
-    c.addEventListener('click', go); c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
-  });
 
   // Copy email
   var cb = document.getElementById('copy-email');
