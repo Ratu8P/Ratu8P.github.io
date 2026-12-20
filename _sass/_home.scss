@@ -28,6 +28,8 @@
       &:hover { color: var(--global-theme-color); }
       &.active { background: var(--home-chip-bg); color: var(--global-theme-color); font-weight: 600; } } }
 
+  .more-link { font-size: 0.85rem; font-weight: 400; margin-left: 0.8rem; }
+
   /* Highlights */
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
   .stat { border: 1px solid var(--home-border); border-radius: var(--home-radius); padding: 1rem; background: var(--global-card-bg-color); transition: transform 0.2s, box-shadow 0.2s;

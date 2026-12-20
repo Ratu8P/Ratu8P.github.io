@@ -22,21 +22,11 @@ description: Haobo (Louie) Zhang, software engineer working on SSD validation au
 </header>
 
 <nav class="home-nav" id="home-nav" aria-label="Page sections">
-  <a href="#highlights">Highlights</a>
   <a href="#experience">Experience</a>
   <a href="#projects">Projects</a>
   <a href="#skills">Skills</a>
   <a href="#education">Education</a>
 </nav>
-
-<section id="highlights" class="reveal">
-  <h2 class="home-h">Highlights</h2>
-  <div class="stats">
-    <div class="stat"><b>2.5s → 112ms</b><span>Order query latency after MySQL slow-log analysis and index tuning</span></div>
-    <div class="stat"><b>1M → 5M records</b><span>Ski lift data system scaled on AWS with JVM tuning and Redis caching</span></div>
-    <div class="stat"><b>+8%</b><span>Camera and LiDAR fusion over the vision-only perception baseline</span></div>
-  </div>
-</section>
 
 <section id="experience" class="reveal">
   <h2 class="home-h">Experience</h2>
@@ -77,7 +67,7 @@ description: Haobo (Louie) Zhang, software engineer working on SSD validation au
 </section>
 
 <section id="projects" class="reveal">
-  <h2 class="home-h">Projects</h2>
+  <h2 class="home-h">Projects <a class="more-link" href="{{ '/projects/' | relative_url }}">Detailed write-ups →</a></h2>
   <div class="filters" id="filters" role="group" aria-label="Filter projects">
     <button class="chip on" type="button" data-filter="all">All</button>
     <button class="chip" type="button" data-filter="ai">AI / CV</button>
@@ -96,7 +86,7 @@ description: Haobo (Louie) Zhang, software engineer working on SSD validation au
       <div class="tags"><span class="chip">YOLOv8</span><span class="chip">OpenCV</span><span class="chip">Python</span><span class="chip">Firebase</span></div>
     </article>
     <article class="card-p" data-tags="ai python mediapipe cnn">
-      <h3>ASL Recognition</h3><div class="when">2024</div>
+      <h3>ASL Recognition</h3><div class="when">Computer vision</div>
       <p>American Sign Language recognition using MediaPipe hand keypoints and a lightweight CNN, classifying 3D keypoints instead of raw images to reduce input size.</p>
       <div class="tags"><span class="chip">MediaPipe</span><span class="chip">CNN</span><span class="chip">Python</span></div>
       <div class="links"><a href="https://github.com/Ratu8P/ASL_Recognition" target="_blank" rel="noopener">Code on GitHub →</a></div>
